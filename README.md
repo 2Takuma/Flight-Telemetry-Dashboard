@@ -17,12 +17,6 @@ The goal is to demonstrate practical experience with:
 - visual analytics and dashboard design
 - simulation modeling and scientific computation
 
-## Why This Project Matters
-
-This project reflects a strong foundation in software engineering, systems thinking, and scientific visualization. It shows the ability to connect multiple components into a single working application: data generation, storage, and visualization.
-
-For internship opportunities, this project is valuable because it demonstrates a hands-on approach to building a functional system that mirrors real-world engineering workflows in aerospace, simulation, and data-driven application development.
-
 ## Key Features
 
 - Real-time satellite telemetry generation
@@ -160,7 +154,3 @@ If you are interested in discussing this project or internship opportunities, fe
 - Email: your.email@example.com
 - LinkedIn: linkedin.com/in/yourprofile
 - GitHub: github.com/your-username
-
-## License
-
-This project is open for educational and portfolio use. If you plan to use it in a professional context, please include attribution.
