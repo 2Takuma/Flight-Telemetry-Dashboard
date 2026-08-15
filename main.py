@@ -35,9 +35,9 @@ def main():
         try:
             # Query database for nearest row
             cursor.execute('''
-                    SELECT pos_x, pos_y, pos_z, vel_x, vel_y, vel_z
-                    FROM flight_data
-                    ORDER BY timestamp DESC
+                    SELECT pos_x, pos_y, pos_z 
+                    FROM flight_data 
+                    ORDER BY timestamp DESC 
                     LIMIT 1
                 ''')
             row = cursor.fetchone()
